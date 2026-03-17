@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobile Combo Repair</title>
+<style>
+body {margin:0;font-family:Arial;background:#f7f7f5;color:#111;}
+header {background:#111;color:white;padding:15px;text-align:center;font-size:24px;}
+nav {display:flex;justify-content:center;gap:20px;background:#eaeaea;padding:10px;}
+nav a {text-decoration:none;color:#111;font-weight:bold;}
+.hero {height:250px;display:flex;align-items:center;justify-content:center;font-size:28px;background:linear-gradient(120deg,#111,#2ecc71);color:white;animation:fade 3s infinite alternate;}
+@keyframes fade {from{opacity:0.6;} to{opacity:1;}}
+.container {padding:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;}
+.card {background:white;padding:15px;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+.card h3 {margin:10px 0;}
+.btn {background:#2ecc71;color:white;padding:10px;border:none;border-radius:5px;cursor:pointer;}
+footer {text-align:center;padding:15px;background:#111;color:white;margin-top:20px;}
+</style>
+</head>
+<body>
+<header>Mobile Combo Repair</header>
+<nav>
+<a href="#">Home</a>
+<a href="#">Models</a>
+<a href="#">Contact</a>
+</nav><div class="hero">Book Your Mobile Combo Repair Now</div><div class="container">
+<div class="card">
+<h3>Samsung S26 Ultra</h3>
+<p>OG Combo: ₹8500</p>
+<p>Normal Combo: ₹4500</p>
+<button class="btn">Book Now</button>
+</div><div class="card">
+<h3>iPhone 17 Pro Max</h3>
+<p>OG Combo: ₹12000</p>
+<p>Normal Combo: ₹7000</p>
+<button class="btn">Book Now</button>
+</div><div class="card">
+<h3>Redmi Note 13</h3>
+<p>OG Combo: ₹3500</p>
+<p>Normal Combo: ₹1800</p>
+<button class="btn">Book Now</button>
+</div>
+</div><footer>Contact: 9876543210</footer></body>
+</html>
